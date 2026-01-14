@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+  data:
+    mongodb:
+      database: random_mail_db
+      host: localhost
+      port: 27017
+
+security:
+  jwt:
+    secret: uC48E9C1bG9W1hYta2R9vZq7nT6LmP0dQx4r8uV2sK8=
+    expiration-ms: 3600000

@@ -1,0 +1,16 @@
+com\example\randommail\config\SecurityConfig.class
+com\example\randommail\model\Mail.class
+com\example\randommail\config\WebConfig.class
+com\example\randommail\repository\MailRepository.class
+com\example\randommail\RandomMailApplication.class
+com\example\randommail\model\Message.class
+com\example\randommail\controller\MessageController.class
+com\example\randommail\controller\AuthController.class
+com\example\randommail\config\CorsConfig.class
+com\example\randommail\repository\UserRepository.class
+com\example\randommail\controller\MailController.class
+com\example\randommail\repository\MessageRepository.class
+com\example\randommail\config\CorsConfig$1.class
+com\example\randommail\model\User.class
+com\example\randommail\security\JwtUtil.class
+com\example\randommail\controller\VoiceController.class
